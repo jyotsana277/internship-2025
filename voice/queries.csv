@@ -1,0 +1,21 @@
+id,query,target_doc
+q01,which early chatbot from 1966 matched keywords to pre-written responses,chatbot.txt
+q02,which chatbots competed for the Loebner Prize,chatbot.txt
+q03,what are the benefits of conversational AI for customer interactions,convAI.txt
+q04,how does conversational AI combine language processing with machine learning in a feedback loop,convAI.txt
+q05,what is long short term memory used for,dl.txt
+q06,how do deep neural networks with many hidden layers model non-linear relationships,dl.txt
+q07,what tools make up the Elastic Stack,es.txt
+q08,can you change the number of primary shards after creating an index,es.txt
+q09,what is the difference between supervised and unsupervised learning,ml.txt
+q10,what is predictive analytics,ml.txt
+q11,how is language generation different from language understanding,nlg.txt
+q12,what software turns data into weather reports and image captions,nlg.txt
+q13,how did hidden Markov models change part of speech tagging,nlp.txt
+q14,what replaced the statistical approach to language processing in 2015,nlp.txt
+q15,why is machine reading comprehension considered AI hard,nlu.txt
+q16,what does a semantic parser do,nlu.txt
+q17,what are the four stages of retrieval augmented generation,rag.txt
+q18,what is prompt stuffing,rag.txt
+q19,what approximate nearest neighbor algorithms do vector databases use,vecdb.txt
+q20,what is locality sensitive hashing used for,vecdb.txt

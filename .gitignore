@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+# audio is regenerated (TTS) or personal (own recordings): keep it out of git
+voice/audio/

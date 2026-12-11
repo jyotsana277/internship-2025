@@ -1,0 +1,161 @@
+set,speaker,id,condition,reference,transcript,word_errors,ref_words,sparse_top1,sparse_top3,sparse_same_top1_as_typed,dense_top1,dense_top3,dense_same_top1_as_typed
+recorded,jyotsana,q01,clean,which early chatbot from 1966 matched keywords to pre-written responses,Which early chatbot from 1966 mapped keywords to pre-written responses?,1,11,1,1,1,1,1,1
+recorded,jyotsana,q01,telephony,which early chatbot from 1966 matched keywords to pre-written responses,which early chatbot from 1966 matched keywords to pre-written responses.,0,11,1,1,1,1,1,1
+recorded,jyotsana,q02,clean,which chatbots competed for the Loebner Prize,Which chatbots competed for the Lobner price?,2,7,1,1,1,1,1,0
+recorded,jyotsana,q02,telephony,which chatbots competed for the Loebner Prize,Which chatbot competed for the Nobel Prize?,2,7,1,1,1,1,1,0
+recorded,jyotsana,q03,clean,what are the benefits of conversational AI for customer interactions,What are the benefits of conversational AI for customer interactions?,0,10,1,1,1,1,1,1
+recorded,jyotsana,q03,telephony,what are the benefits of conversational AI for customer interactions,What are the benefits of conversation AI for customer interaction?,2,10,1,1,1,1,1,1
+recorded,jyotsana,q04,clean,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+recorded,jyotsana,q04,telephony,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+recorded,jyotsana,q05,clean,what is long short term memory used for,What is long short term memory used for?,0,8,1,1,1,0,1,0
+recorded,jyotsana,q05,telephony,what is long short term memory used for,What is long short film memory used for?,1,8,1,1,1,1,1,0
+recorded,jyotsana,q06,clean,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model non-VBI relationships?,1,13,1,1,1,1,1,1
+recorded,jyotsana,q06,telephony,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model non-digit added functionships?,3,13,1,1,1,1,1,0
+recorded,jyotsana,q07,clean,what tools make up the Elastic Stack,What tools make up the elastic stack?,0,7,1,1,1,1,1,1
+recorded,jyotsana,q07,telephony,what tools make up the Elastic Stack,What tools make up the elastic stack?,0,7,1,1,1,1,1,1
+recorded,jyotsana,q08,clean,can you change the number of primary shards after creating an index,Can you change the number of primary shards after creating an index?,0,12,1,1,1,1,1,1
+recorded,jyotsana,q08,telephony,can you change the number of primary shards after creating an index,Can you change the number of primary shots after creating an index?,1,12,1,1,1,1,1,1
+recorded,jyotsana,q09,clean,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+recorded,jyotsana,q09,telephony,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+recorded,jyotsana,q10,clean,what is predictive analytics,What is predictive analytics?,0,4,1,1,1,1,1,1
+recorded,jyotsana,q10,telephony,what is predictive analytics,What is predictive analytics?,0,4,1,1,1,1,1,1
+recorded,jyotsana,q11,clean,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+recorded,jyotsana,q11,telephony,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+recorded,jyotsana,q12,clean,what software turns data into weather reports and image captions,What software turns data into weather reports and image captioning?,1,10,1,1,1,1,1,1
+recorded,jyotsana,q12,telephony,what software turns data into weather reports and image captions,What software turns data into weather reports and image captions?,0,10,1,1,1,1,1,1
+recorded,jyotsana,q13,clean,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of speech tagging?,0,10,1,1,1,1,1,1
+recorded,jyotsana,q13,telephony,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of speech tagging?,0,10,1,1,1,1,1,1
+recorded,jyotsana,q14,clean,what replaced the statistical approach to language processing in 2015,What replaced the statistical approach to language processing in 2015?,0,10,1,1,1,1,1,1
+recorded,jyotsana,q14,telephony,what replaced the statistical approach to language processing in 2015,What replaced the statistical approach to language processing in 2015?,0,10,1,1,1,1,1,1
+recorded,jyotsana,q15,clean,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered AI hard?,0,8,1,1,1,0,1,1
+recorded,jyotsana,q15,telephony,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered AI hard?,0,8,1,1,1,0,1,1
+recorded,jyotsana,q16,clean,what does a semantic parser do,What does a semantic parser do?,0,6,0,1,1,1,1,1
+recorded,jyotsana,q16,telephony,what does a semantic parser do,What does a semantic parser do?,0,6,0,1,1,1,1,1
+recorded,jyotsana,q17,clean,what are the four stages of retrieval augmented generation,What are the four stages of retrieval augmented generation?,0,9,0,1,1,0,1,1
+recorded,jyotsana,q17,telephony,what are the four stages of retrieval augmented generation,What are the four stages of retrieval of minted generation?,2,9,1,1,0,0,1,1
+recorded,jyotsana,q18,clean,what is prompt stuffing,What is prompt stuffing?,0,4,1,1,1,1,1,1
+recorded,jyotsana,q18,telephony,what is prompt stuffing,What is prompt stuffing?,0,4,1,1,1,1,1,1
+recorded,jyotsana,q19,clean,what approximate nearest neighbor algorithms do vector databases use,What approximate nearest neighbor algorithms do vector databases use?,0,9,1,1,1,1,1,1
+recorded,jyotsana,q19,telephony,what approximate nearest neighbor algorithms do vector databases use,What approximate nearest neighbor algorithms do vector databases mean?,1,9,1,1,1,1,1,1
+recorded,jyotsana,q20,clean,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
+recorded,jyotsana,q20,telephony,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
+tts,david,q01,clean,which early chatbot from 1966 matched keywords to pre-written responses,which early chatbot from 1966 matched keywords to pre-written responses.,0,11,1,1,1,1,1,1
+tts,david,q01,telephony,which early chatbot from 1966 matched keywords to pre-written responses,which early chatbot from 1966 matched keywords to pre-written responses.,0,11,1,1,1,1,1,1
+tts,david,q02,clean,which chatbots competed for the Loebner Prize,Which chatbots competed for the Loebner Prize?,0,7,1,1,1,1,1,0
+tts,david,q02,telephony,which chatbots competed for the Loebner Prize,which chatbots competed for the Loebner Prize.,0,7,1,1,1,1,1,1
+tts,david,q03,clean,what are the benefits of conversational AI for customer interactions,What are the benefits of conversational AI for customer interactions?,0,10,1,1,1,1,1,1
+tts,david,q03,telephony,what are the benefits of conversational AI for customer interactions,What are the benefits of conversational AI for customer interaction?,1,10,1,1,1,1,1,1
+tts,david,q04,clean,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+tts,david,q04,telephony,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+tts,david,q05,clean,what is long short term memory used for,What is long short term memory used for?,0,8,1,1,1,0,1,0
+tts,david,q05,telephony,what is long short term memory used for,What is long short term memory used for?,0,8,1,1,1,0,1,0
+tts,david,q06,clean,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model non-linear relationships?,0,13,1,1,1,1,1,1
+tts,david,q06,telephony,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model non-linear relationships?,0,13,1,1,1,1,1,1
+tts,david,q07,clean,what tools make up the Elastic Stack,What tools make up the elastic stack?,0,7,1,1,1,1,1,1
+tts,david,q07,telephony,what tools make up the Elastic Stack,What tools make up the elastic stack?,0,7,1,1,1,1,1,1
+tts,david,q08,clean,can you change the number of primary shards after creating an index,Can you change the number of primary shards after creating an index?,0,12,1,1,1,1,1,1
+tts,david,q08,telephony,can you change the number of primary shards after creating an index,Can you change the number of primary shards after creating an index?,0,12,1,1,1,1,1,1
+tts,david,q09,clean,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+tts,david,q09,telephony,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+tts,david,q10,clean,what is predictive analytics,What is predictive analytics?,0,4,1,1,1,1,1,1
+tts,david,q10,telephony,what is predictive analytics,What is predictive analytics?,0,4,1,1,1,1,1,1
+tts,david,q11,clean,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+tts,david,q11,telephony,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+tts,david,q12,clean,what software turns data into weather reports and image captions,What software turns data into weather reports and image captions?,0,10,1,1,1,1,1,1
+tts,david,q12,telephony,what software turns data into weather reports and image captions,What software turns data into weather reports and image captions?,0,10,1,1,1,1,1,1
+tts,david,q13,clean,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of speech tagging?,0,10,1,1,1,1,1,1
+tts,david,q13,telephony,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of speech tagging?,0,10,1,1,1,1,1,1
+tts,david,q14,clean,what replaced the statistical approach to language processing in 2015,what replaced the statistical approach to language processing in 2015.,0,10,1,1,1,1,1,1
+tts,david,q14,telephony,what replaced the statistical approach to language processing in 2015,what replaced the statistical approach to language processing in 2015.,0,10,1,1,1,1,1,1
+tts,david,q15,clean,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered A-hard?,1,8,1,1,0,1,1,0
+tts,david,q15,telephony,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered a heart?,2,8,1,1,0,1,1,0
+tts,david,q16,clean,what does a semantic parser do,What does a semantic parser do?,0,6,0,1,1,1,1,1
+tts,david,q16,telephony,what does a semantic parser do,What does a semantic parser do?,0,6,0,1,1,1,1,1
+tts,david,q17,clean,what are the four stages of retrieval augmented generation,What are the four stages of retrieval augmented generation?,0,9,0,1,1,0,1,1
+tts,david,q17,telephony,what are the four stages of retrieval augmented generation,What are the four stages of retrieval augmented generation?,0,9,0,1,1,0,1,1
+tts,david,q18,clean,what is prompt stuffing,What is prompt stuffing?,0,4,1,1,1,1,1,1
+tts,david,q18,telephony,what is prompt stuffing,What is prompt stuffing?,0,4,1,1,1,1,1,1
+tts,david,q19,clean,what approximate nearest neighbor algorithms do vector databases use,What approximate nearest neighbor algorithms do vector databases use?,0,9,1,1,1,1,1,1
+tts,david,q19,telephony,what approximate nearest neighbor algorithms do vector databases use,What approximate nearest neighbor algorithms do vector databases use?,0,9,1,1,1,1,1,1
+tts,david,q20,clean,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
+tts,david,q20,telephony,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
+tts,hazel,q01,clean,which early chatbot from 1966 matched keywords to pre-written responses,Which early chatbot from 1966 matched keywords to pre-written responses?,0,11,1,1,1,1,1,1
+tts,hazel,q01,telephony,which early chatbot from 1966 matched keywords to pre-written responses,which early chapters from 1966 matched key words to pre-written responses.,3,11,1,1,1,1,1,1
+tts,hazel,q02,clean,which chatbots competed for the Loebner Prize,which Chetbuts competed for the Lobner Prize.,2,7,1,1,1,1,1,0
+tts,hazel,q02,telephony,which chatbots competed for the Loebner Prize,Which checklist completed for the Lozner Prize?,3,7,1,1,1,1,1,0
+tts,hazel,q03,clean,what are the benefits of conversational AI for customer interactions,What are the benefits of conversational AI for customer interactions?,0,10,1,1,1,1,1,1
+tts,hazel,q03,telephony,what are the benefits of conversational AI for customer interactions,What are the benefits of conversational AI for customer interaction?,1,10,1,1,1,1,1,1
+tts,hazel,q04,clean,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+tts,hazel,q04,telephony,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+tts,hazel,q05,clean,what is long short term memory used for,What is long short-term memory used for?,0,8,1,1,1,0,1,0
+tts,hazel,q05,telephony,what is long short term memory used for,What is long short term memory used for?,0,8,1,1,1,0,1,0
+tts,hazel,q06,clean,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model nonlinear relationships?,2,13,1,1,1,1,1,1
+tts,hazel,q06,telephony,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model nonlinear relationships?,2,13,1,1,1,1,1,1
+tts,hazel,q07,clean,what tools make up the Elastic Stack,What tools make up the elastic stack?,0,7,1,1,1,1,1,1
+tts,hazel,q07,telephony,what tools make up the Elastic Stack,What tools make up the elastic stack?,0,7,1,1,1,1,1,1
+tts,hazel,q08,clean,can you change the number of primary shards after creating an index,Can you change the number of primary shards after creating an index?,0,12,1,1,1,1,1,1
+tts,hazel,q08,telephony,can you change the number of primary shards after creating an index,Can you change the number of primary shots after creating an index?,1,12,1,1,1,1,1,1
+tts,hazel,q09,clean,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+tts,hazel,q09,telephony,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+tts,hazel,q10,clean,what is predictive analytics,What is Predictive Analytics?,0,4,1,1,1,1,1,1
+tts,hazel,q10,telephony,what is predictive analytics,What is predictive analytics?,0,4,1,1,1,1,1,1
+tts,hazel,q11,clean,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+tts,hazel,q11,telephony,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+tts,hazel,q12,clean,what software turns data into weather reports and image captions,What software turns data into weather reports and image captions?,0,10,1,1,1,1,1,1
+tts,hazel,q12,telephony,what software turns data into weather reports and image captions,What software turns data into weather reports and image captions?,0,10,1,1,1,1,1,1
+tts,hazel,q13,clean,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of speech tagging?,0,10,1,1,1,1,1,1
+tts,hazel,q13,telephony,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of speech tagging?,0,10,1,1,1,1,1,1
+tts,hazel,q14,clean,what replaced the statistical approach to language processing in 2015,Watt replaced the statistical approach to language processing in 2015.,1,10,1,1,1,1,1,1
+tts,hazel,q14,telephony,what replaced the statistical approach to language processing in 2015,What replaced the statistical approach to language processing in 2015?,0,10,1,1,1,1,1,1
+tts,hazel,q15,clean,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered AI hard?,0,8,1,1,1,0,1,1
+tts,hazel,q15,telephony,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered AI hard?,0,8,1,1,1,0,1,1
+tts,hazel,q16,clean,what does a semantic parser do,What does a semantic parser do?,0,6,0,1,1,1,1,1
+tts,hazel,q16,telephony,what does a semantic parser do,What does a semantic power do?,1,6,0,1,1,1,1,0
+tts,hazel,q17,clean,what are the four stages of retrieval augmented generation,What are the four stages of retrieval augmented generation?,0,9,0,1,1,0,1,1
+tts,hazel,q17,telephony,what are the four stages of retrieval augmented generation,What are the four stages of retrieval augmented generation?,0,9,0,1,1,0,1,1
+tts,hazel,q18,clean,what is prompt stuffing,What is prompt stuffing?,0,4,1,1,1,1,1,1
+tts,hazel,q18,telephony,what is prompt stuffing,What is chrome stuffing?,1,4,1,1,1,0,1,0
+tts,hazel,q19,clean,what approximate nearest neighbor algorithms do vector databases use,What approximate nearest-neighbor algorithms do vector databases use?,0,9,1,1,1,1,1,1
+tts,hazel,q19,telephony,what approximate nearest neighbor algorithms do vector databases use,What approximates nearest-neighbor algorithms to vector databases used?,3,9,1,1,1,1,1,1
+tts,hazel,q20,clean,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
+tts,hazel,q20,telephony,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
+tts,zira,q01,clean,which early chatbot from 1966 matched keywords to pre-written responses,which early shot but from 1966 matched keywords to pre-written responses.,2,11,1,1,1,1,1,1
+tts,zira,q01,telephony,which early chatbot from 1966 matched keywords to pre-written responses,which early choppess from 1966 matched keywords to pre-written responses.,1,11,1,1,1,1,1,1
+tts,zira,q02,clean,which chatbots competed for the Loebner Prize,Which chatbots competed for the Lobner Prize?,1,7,1,1,1,1,1,0
+tts,zira,q02,telephony,which chatbots competed for the Loebner Prize,Which chat box competed for the Loebner Prize?,2,7,1,1,1,1,1,0
+tts,zira,q03,clean,what are the benefits of conversational AI for customer interactions,What are the benefits of conversational AI for customer interactions?,0,10,1,1,1,1,1,1
+tts,zira,q03,telephony,what are the benefits of conversational AI for customer interactions,What are the benefits of conversational AI for customer interaction?,1,10,1,1,1,1,1,1
+tts,zira,q04,clean,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+tts,zira,q04,telephony,how does conversational AI combine language processing with machine learning in a feedback loop,How does conversational AI combine language processing with machine learning in a feedback loop?,0,14,1,1,1,1,1,1
+tts,zira,q05,clean,what is long short term memory used for,What is long short term memory used for?,0,8,1,1,1,0,1,0
+tts,zira,q05,telephony,what is long short term memory used for,what is long short term memory used for?,0,8,1,1,1,0,1,0
+tts,zira,q06,clean,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model non-linear relationships?,0,13,1,1,1,1,1,1
+tts,zira,q06,telephony,how do deep neural networks with many hidden layers model non-linear relationships,How do deep neural networks with many hidden layers model nonlinear relationships?,2,13,1,1,1,1,1,1
+tts,zira,q07,clean,what tools make up the Elastic Stack,What tools make up the elastic stack?,0,7,1,1,1,1,1,1
+tts,zira,q07,telephony,what tools make up the Elastic Stack,What tools make up the elastic stacks?,1,7,1,1,1,1,1,1
+tts,zira,q08,clean,can you change the number of primary shards after creating an index,Can you change the number of primary shards after creating an index?,0,12,1,1,1,1,1,1
+tts,zira,q08,telephony,can you change the number of primary shards after creating an index,Can you change the number of primary shards after creating an index?,0,12,1,1,1,1,1,1
+tts,zira,q09,clean,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+tts,zira,q09,telephony,what is the difference between supervised and unsupervised learning,What is the difference between supervised and unsupervised learning?,0,9,0,1,1,1,1,1
+tts,zira,q10,clean,what is predictive analytics,What is predictive analytics?,0,4,1,1,1,1,1,1
+tts,zira,q10,telephony,what is predictive analytics,What is predictive analytics?,0,4,1,1,1,1,1,1
+tts,zira,q11,clean,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+tts,zira,q11,telephony,how is language generation different from language understanding,How is language generation different from language understanding?,0,8,0,1,1,1,1,1
+tts,zira,q12,clean,what software turns data into weather reports and image captions,What software turns data into weather reports and image captions?,0,10,1,1,1,1,1,1
+tts,zira,q12,telephony,what software turns data into weather reports and image captions,what software turns data into weather reports and image captions.,0,10,1,1,1,1,1,1
+tts,zira,q13,clean,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of speech tagging?,0,10,1,1,1,1,1,1
+tts,zira,q13,telephony,how did hidden Markov models change part of speech tagging,How did hidden Markov models change part of beach tagging?,1,10,1,1,1,1,1,1
+tts,zira,q14,clean,what replaced the statistical approach to language processing in 2015,What replaced the statistical approach to language processing in 2015?,0,10,1,1,1,1,1,1
+tts,zira,q14,telephony,what replaced the statistical approach to language processing in 2015,What replaced the statistical approach to language processing in 2015?,0,10,1,1,1,1,1,1
+tts,zira,q15,clean,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered AI hard?,0,8,1,1,1,0,1,1
+tts,zira,q15,telephony,why is machine reading comprehension considered AI hard,Why is machine reading comprehension considered AI hard?,0,8,1,1,1,0,1,1
+tts,zira,q16,clean,what does a semantic parser do,What does a semantic parser do?,0,6,0,1,1,1,1,1
+tts,zira,q16,telephony,what does a semantic parser do,What does a semantic parser do?,0,6,0,1,1,1,1,1
+tts,zira,q17,clean,what are the four stages of retrieval augmented generation,What are the four stages of retrieval augmented generation?,0,9,0,1,1,0,1,1
+tts,zira,q17,telephony,what are the four stages of retrieval augmented generation,What are the four stages of retrieval augmented generation?,0,9,0,1,1,0,1,1
+tts,zira,q18,clean,what is prompt stuffing,What is prompt stuffing?,0,4,1,1,1,1,1,1
+tts,zira,q18,telephony,what is prompt stuffing,What is prom stuffing?,1,4,1,1,1,1,1,1
+tts,zira,q19,clean,what approximate nearest neighbor algorithms do vector databases use,What approximate nearest neighbor algorithms do vector databases use?,0,9,1,1,1,1,1,1
+tts,zira,q19,telephony,what approximate nearest neighbor algorithms do vector databases use,What approximate nearest neighbor algorithms do vector databases use?,0,9,1,1,1,1,1,1
+tts,zira,q20,clean,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
+tts,zira,q20,telephony,what is locality sensitive hashing used for,What is locality sensitive hashing used for?,0,7,1,1,1,1,1,1
