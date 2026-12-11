@@ -100,3 +100,66 @@ python voice/eval_voice.py --model openai/whisper-small.en --snr 10
 
 Audio files are not committed (`voice/audio/` is gitignored): synthetic clips can be
 regenerated, and recordings are personal.
+
+## Answer step: retrieval-augmented generation (RAG)
+
+Added on the `rag-answers` branch (December 2026). The search above only *finds* passages; this
+step *answers* the question from them, the generation half of RAG.
+
+- **Retrieval:** dense search (all-MiniLM-L6-v2 on the same Elasticsearch index), top 3 chunks.
+- **Generation:** Qwen2.5-1.5B-Instruct, an open model run locally on CPU (greedy decoding). The
+  prompt numbers the 3 passages and tells the model to answer only from them, cite them as
+  [1]-[3], and reply "Not in the documents." when they do not contain the answer.
+- **Question sets:** the 20 typed questions; the same 20 spoken by the author and transcribed over
+  simulated phone audio at 10 dB by Whisper base.en (27.8% WER) and small.en (6.8% WER); and
+  5 on-topic questions whose answers are **not** in the corpus (`unanswerable.csv`).
+- **Metrics (automatic):**
+  - **Answer correct:** the answer contains the key fact(s) in `answer_key.csv`, written from the
+    corpus sentence that answers each question. Strict: an answer drawn from the model's own
+    background knowledge instead of the passage counts as wrong.
+  - **Correct cite:** at least one cited passage comes from the right topic file.
+  - **Refused:** the model said "Not in the documents."
+
+Code: `voice/rag_answer.py`. Results: `results/rag_summary.md`, per-answer rows in
+`results/rag_rows.csv`.
+
+| Questions | n | Right file in top 3 | Answer correct | Refused | Cited the right passage |
+|---|---|---|---|---|---|
+| Typed | 20 | 100% | 60% | 10% | 10% |
+| Spoken, phone audio, Whisper base.en (27.8% WER) | 20 | 100% | 35% | 55% | 5% |
+| Spoken, phone audio, Whisper small.en (6.8% WER) | 20 | 100% | 60% | 25% | 15% |
+| Not answerable from the corpus | 5 | - | - | **100%** | - |
+
+Mean generation time: 25 s per answer on a laptop CPU.
+
+### Findings
+
+1. **No made-up answers to unanswerable questions.** All 5 questions whose answers are not in the
+   corpus (for example, who founded Elastic) got "Not in the documents."
+2. **Bad transcripts make the model refuse rather than invent.** With Whisper base.en on phone
+   audio, refusals rose from 10% to 55% and correct answers fell from 60% to 35%; garbled
+   questions such as "What is wrong with nothing?" (for "what is prompt stuffing") were
+   declined, not answered wrongly. With small.en the correct-answer rate was back at the typed
+   level (60%). Better speech recognition, not a bigger LLM, recovered the answers.
+3. **Retrieval was not the bottleneck.** The right topic file was in the top 3 for every
+   question in every set; the misses came from the generation step.
+4. **The 1.5B model mostly ignores the citation instruction.** Only 3 of 20 typed answers
+   included a citation, even with an example in the prompt. Citations need a larger model or
+   constrained output before they can be relied on.
+5. **Some answers leak background knowledge.** For "what is predictive analytics" the model
+   answered from general knowledge ("forecast future outcomes based on historical data")
+   instead of the passage ("the application of ML to business problems").
+
+### Limitations
+
+- 20 questions, one real speaker, one small open model, greedy decoding. Each question is 5
+  percentage points.
+- "Answer correct" is a key-term check, not a human judgement; it is strict on partial answers.
+- A human rating study has not been run yet. `results/rating_sheet.csv` holds the 20 typed
+  answers with columns for correctness, usefulness and made-up facts, ready for 5-8 raters.
+
+### Reproduce
+
+```bash
+python voice/rag_answer.py          # needs Elasticsearch running; downloads Qwen2.5-1.5B (~3 GB) once
+```
